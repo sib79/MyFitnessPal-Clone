@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node backend/index.js",
-    "build": "cd backend && npm install && cd ../frontend && npm install && npm run build"
+    "start": "node init && node backend/index.js",
+    "build": "node init && cd backend && npm install && cd ../frontend && npm install && npm run build"
   },
   "repository": {
     "type": "git",
